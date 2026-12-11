@@ -1,0 +1,38 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Environment variables (allow .env.example templates)
+.env
+.env.*
+!.env.example
+
+# Build outputs
+dist/
+build/
+
+# Uploads and runtime media/local DB
+uploads/
+backend/uploads/audio/*
+!backend/uploads/audio/.gitkeep
+backend/data/local_db.json
+
+# Test coverage
+coverage/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS & Editor artifacts
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
